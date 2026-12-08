@@ -15,6 +15,8 @@ Contoh basic untuk dokumen draft:
       icon: x
       tree:
         priority: 0
+    tags:
+      draft
 --- 
 ```
 
@@ -31,7 +33,6 @@ Contoh basic untuk dokumen released:
       tree:
         priority: 0
     tags:
-      - example
       #isi tag disini
 ---
 ```
