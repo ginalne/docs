@@ -23,12 +23,12 @@ Contoh basic untuk dokumen draft:
 >**note** Tips Command
 >Anda bisa ketik ***`/draft`*** dimanapun di dokumen tersebut untuk mengubahnya menjadi draft
 
-Contoh basic untuk dokumen released:
+Contoh basic untuk dokumen release:
 ```yaml
 ---
-    status: released
+    status: release
     title: #isi judul disini
-    desciption: #isi deskripsi disini
+    description: #isi deskripsi disini
     pageDecoration:
       tree:
         priority: 0
@@ -38,7 +38,7 @@ Contoh basic untuk dokumen released:
 ```
 
 >**note** Tips Command
->Anda bisa ketik ***`/release`*** dimanapun di dokumen tersebut untuk mengubahnya menjadi draft
+>Anda bisa ketik ***`/release`*** dimanapun di dokumen tersebut untuk mengubahnya menjadi release
 
 Contoh basic untuk dokumen group:
 ```yaml
