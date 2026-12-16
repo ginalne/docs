@@ -39,14 +39,22 @@ Username tidak boleh diawali angka, titik, atau garis bawah, tidak boleh diakhir
 
 ## Mengonfirmasi Email
 
-1. Buka email dari Ginalne dan klik tautan konfirmasinya. Periksa juga folder spam.
-2. Kembali ke halaman Ginalne sebelumnya.
-3. Klik [[^button|I've verified it.]]
+Setelah mendaftar, halaman [[^field|Email Verification Sent]] tampil dan Ginalne mengirim email konfirmasi.
 
-Tautan konfirmasi berlaku selama 3 hari. Jika sudah kedaluwarsa atau emailnya tidak masuk, klik [[^button|I've verified it.]] lalu pilih [[^button|Resend Email]].
+1. Buka email dari Ginalne. Periksa juga folder spam.
+2. Klik tautan konfirmasinya, lalu tunggu tulisan [[^field|Your email has been successfully verified!]]
+3. Buka kembali [halaman utama Ginalne](https://www.ginalne.com). Di browser yang sama, Anda sudah masuk.
 
 >**success** Akun Anda aktif
-> Anda akan diarahkan ke halaman Welcome to Ginalne untuk memilih avatar, nama, dan bio. Semuanya dapat diubah lagi dari halaman Account.
+> Lengkapi avatar, nama, dan bio lewat menu akun ➜ [[^field|Account]] ➜ [[^button|Edit profile]].
+
+### Email Tidak Masuk
+
+Tautan konfirmasi berlaku selama 3 hari. Jika sudah kedaluwarsa atau emailnya tidak masuk:
+
+1. Di halaman [[^field|Email Verification Sent]], klik [[^field|I didn't receive an email for verification]].
+2. Klik [[^button|Resend Email]]. Halaman masuk akan tampil.
+3. Masuk dengan akun Anda. Email baru dikirim setelah Anda masuk.
 
 ## Memakai Google atau Facebook
 
@@ -66,4 +74,5 @@ Akun Google atau Facebook dapat dipakai untuk masuk setelah terhubung dengan aku
   * [TODO] Konfirmasi bahwa username memang tidak dapat diubah. Halaman Account saat ini hanya menampilkannya.
   * [TODO] Coba alur menghubungkan Google dan Facebook sampai selesai, baik lewat login maupun pendaftaran, lalu sesuaikan langkahnya.
   * [TODO] Tambahkan gambar formulir pendaftaran.
+  * [TODO] Tombol I've verified it. dan To Login tidak melanjutkan ke halaman lain setelah email dikonfirmasi. Setelah diperbaiki di aplikasi, sesuaikan langkah 3 pada [[#Mengonfirmasi Email]].
 -->
