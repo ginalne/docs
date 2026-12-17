@@ -89,6 +89,5 @@ Tim tidak perlu membangun situs, sistem pembayaran, dan daftar pelanggan secara 
 > Boleh. Anda juga dapat mengelompokkannya dalam satu Label.
 
 <!--
-  * [TODO] Konfirmasi apakah jumlah Pro per akun dibatasi.
   * [TODO] Contoh aplikasi kasir hanyalah penamaan generik. Ganti bila ada contoh nyata yang boleh ditampilkan.
 -->

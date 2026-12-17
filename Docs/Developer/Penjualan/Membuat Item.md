@@ -78,6 +78,8 @@ Centang [[^field|Have Active Timespan on first use]], lalu isi [[^field|Active T
 >**warning** Perubahan kemampuan berlaku bagi pembeli lama
 > Batas dan kemampuan yang diubah juga berlaku pada Item yang sudah dibeli. Menghapus kemampuan akan menghapus pengaturan Pro dan pengguna milik pembeli. Untuk penawaran yang berbeda, buat Item baru.
 
+Perubahan [[^field|Active Timespan]] tidak menggeser tanggal berakhir Item yang sedang berjalan. Nilai yang baru dipakai ketika pembeli menekan [[^button|Use]] atau [[^button|Renew]] sesudahnya, termasuk untuk Item yang dibeli sebelum perubahan.
+
 ## Lihat Juga
 
 - [[Docs/Developer/Penjualan/Membuat Subscription]]
@@ -85,6 +87,5 @@ Centang [[^field|Have Active Timespan on first use]], lalu isi [[^field|Active T
 
 <!--
   * [TODO] Active Timespan diisi dalam detik. Pertimbangkan pilihan hari atau bulan di formulir, lalu sederhanakan tabel Masa Aktif.
-  * [TODO] Konfirmasi pengaruh perubahan Active Timespan pada Item yang sudah berjalan.
   * [TODO] Tambahkan gambar formulir Item.
 -->

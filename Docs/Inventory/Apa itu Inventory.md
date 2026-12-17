@@ -52,10 +52,20 @@ flowchart LR
 | Tab | Isi |
 | --- | --- |
 | [[^field|Active]] | Item yang sedang berjalan. |
-| [[^field|Attention]] | Item yang perlu diperiksa, misalnya segera berakhir atau belum memiliki Pro. |
+| [[^field|Attention]] | Item yang perlu diperiksa. Lihat [[#Yang Perlu Diperiksa]]. |
 | [[^field|Renewal]] | Item yang akan atau sudah berakhir dan dapat diperpanjang. |
 | [[^field|Expired]] | Item yang sudah berakhir atau dihentikan sementara. |
 | [[^field|All]] | Semua Item, termasuk yang belum dipakai. |
+
+### Yang Perlu Diperiksa
+
+Sebuah Item masuk ke tab [[^field|Attention]] ketika:
+
+- masa aktifnya tinggal 30 hari atau kurang, dan belum ada penggantinya. Untuk masa aktif pendek, batasnya seperempat dari masa aktif tersebut;
+- baru berakhir dalam 90 hari terakhir dan belum diperpanjang;
+- belum memiliki Pro, atau ada Pro yang belum memiliki pengguna;
+- perubahan akses belum terkirim ke aplikasinya lebih dari satu jam;
+- sedang dihentikan sementara.
 
 ## Status Item
 
@@ -99,7 +109,6 @@ flowchart LR
 > Data di aplikasi tetap ada. Anda dapat membukanya lagi setelah [[Docs/Inventory/Memperpanjang Item|memperpanjang Item]].
 
 <!--
-  * [TODO] Konfirmasi aturan tab Attention: Item yang berakhir dalam 30 hari, berakhir dalam 90 hari terakhir, tanpa Pro, tanpa pengguna, gagal sinkron, atau dihentikan sementara.
   * [TODO] Konfirmasi berapa lama data disimpan di Raven dan Phoenix setelah Item berakhir.
   * [TODO] Tambahkan gambar halaman Inventory dengan penanda pada tab dan tombol.
 -->

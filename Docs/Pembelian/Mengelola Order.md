@@ -51,7 +51,7 @@ Buka order di tab [[^field|Payment]], lalu ikuti langkah di [[Docs/Pembelian/Ker
 Tombol ini tidak tersedia dalam dua keadaan:
 
 - **Masih ada pembayaran yang berjalan.** Klik [[^button|Cancel payment]] lebih dahulu, baru batalkan order.
-- **Sebagian sudah dibayar.** Order tidak dapat dibatalkan dari halaman ini.
+- **Sebagian sudah dibayar.** Order tidak dapat dibatalkan dari halaman ini. Lunasi sisanya, atau [[Docs/Bantuan/Penyelesaian Masalah#Menghubungi Kami|hubungi kami]] bila Anda tidak ingin melanjutkan.
 
 ## Order yang Selesai
 
@@ -73,6 +73,6 @@ Buka order di tab [[^field|Done]] untuk melihat rincian pembayaran. Jika order b
 - [[Legal/Refund|Refund & Dispute Policy]]
 
 <!--
-  * [TODO] Tentukan apa yang harus dilakukan pembeli ketika order yang sudah dibayar sebagian ingin dibatalkan.
+  * [TODO] Konfirmasi bahwa pembatalan order yang sudah dibayar sebagian ditangani lewat kontak bantuan, lalu tentukan cara dananya dikembalikan.
   * [TODO] Tambahkan gambar kartu order beserta statusnya.
 -->

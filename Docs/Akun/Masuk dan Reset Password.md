@@ -9,7 +9,7 @@
 
 # Masuk dan Reset Password
 
->**note** Akun Ginalne juga dipakai untuk masuk ke aplikasi lain yang terhubung, sehingga password yang baru berlaku di semuanya.
+>**note** Akun Ginalne juga dipakai untuk masuk ke aplikasi lain yang terhubung, sehingga password yang baru berlaku di semuanya. Lihat [[Docs/Akun/Satu Akun untuk Semua Aplikasi]].
 
 ## Masuk
 
@@ -40,14 +40,15 @@ Anda yang sedang masuk juga dapat mengganti password lewat Account ➜ [[^field|
 
 ## Keluar
 
-Buka menu akun di bilah navigasi, lalu klik [[^button|Logout]]. Anda hanya keluar dari Ginalne di browser yang sedang dipakai.
+Buka menu akun di bilah navigasi, lalu klik [[^button|Logout]]. Aplikasi web lain yang memakai akun Ginalne di browser yang sama juga ikut keluar. Browser dan perangkat lain tidak terpengaruh. Penjelasannya ada di [[Docs/Akun/Satu Akun untuk Semua Aplikasi#Keluar dari Aplikasi]].
 
 ## Lihat Juga
 
 - [[Docs/Akun/Membuat Akun]]
+- [[Docs/Akun/Satu Akun untuk Semua Aplikasi]]
 - [[Docs/Bantuan/Penyelesaian Masalah]]
 
 <!--
-  * [TODO] Konfirmasi kalimat bahwa password baru berlaku di aplikasi lain (Phoenix, Raven, Griffin, Garuda).
+  * [TODO] Password baru sudah diperiksa berlaku di Phoenix, karena Phoenix tidak menyimpan password sendiri. Konfirmasi hal yang sama untuk Raven, Griffin, dan Garuda.
   * [TODO] Tambahkan gambar halaman masuk.
 -->

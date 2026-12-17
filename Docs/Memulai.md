@@ -16,7 +16,7 @@ Ginalne mempertemukan developer dengan orang yang mendukung karyanya. Developer 
 ## Langkah Pertama
 
 1. **Buat akun.** Daftar di [[Docs/Akun/Membuat Akun]], lalu konfirmasi email Anda.
-2. **Temukan Pro yang Anda suka.** Beranda menampilkan Pro dan Subscription yang sedang ditawarkan.
+2. **Temukan Pro yang Anda suka.** Beranda menampilkan Pro dan Subscription yang sedang ditawarkan. Selengkapnya lihat [[Docs/Pro/Menemukan Pro]].
 3. **Berlangganan.** Klik [[^button|Subscribe Now!]] di halaman Pro. Pilihan Basic tidak dipungut biaya. Selengkapnya lihat [[Docs/Pro/Berlangganan Pro]].
 4. **Beli yang Anda butuhkan.** Klik [[^button|Shop]] di halaman Pro, lalu selesaikan pembayaran. Selengkapnya lihat [[Docs/Pembelian/Cara Kerja Pembelian]].
 5. **Gunakan item Anda.** Item yang sudah dibeli menunggu di [[Docs/Inventory/Apa itu Inventory|Inventory]] sampai Anda memakainya.
@@ -32,12 +32,17 @@ Ginalne mempertemukan developer dengan orang yang mendukung karyanya. Developer 
 | Mengetahui arti sebuah istilah | [[Docs/Istilah]] |
 | Masuk kembali atau mengganti password | [[Docs/Akun/Masuk dan Reset Password]] |
 | Memverifikasi nomor telepon | [[Docs/Akun/Data Pribadi dan Verifikasi Telepon]] |
+| Mengganti avatar, nama, atau bio | [[Docs/Akun/Mengatur Profil]] |
+| Membaca pemberitahuan | [[Docs/Akun/Notifikasi]] |
+| Menulis postingan atau komentar | [[Docs/Komunitas/Postingan]] |
 | Membayar atau membatalkan order | [[Docs/Pembelian/Mengelola Order]] |
 | Memakai item yang sudah dibeli | [[Docs/Inventory/Menggunakan Item]] |
+| Menjawab undangan dari email | [[Docs/Inventory/Menerima Undangan Item]] |
 | Memperpanjang item yang akan berakhir | [[Docs/Inventory/Memperpanjang Item]] |
 | Menerbitkan karya saya | [[Docs/Developer/Pengenalan]] |
 | Menjual item atau Subscription | [[Docs/Developer/Penjualan/Cara Kerja Penjualan]] |
 | Menyelesaikan kendala | [[Docs/Bantuan/Penyelesaian Masalah]] |
+| Mengirim saran | [[Docs/Bantuan/Memberi Masukan]] |
 
 ## Bahasa dan Tampilan
 

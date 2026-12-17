@@ -20,7 +20,7 @@ Semua bagian saling terhubung: [[Docs/Pro/Apa itu Pro|Pro]] menjadi etalase, sed
 | Istilah | Penjelasan |
 | --- | --- |
 | [[Docs/Developer/Membuat Pro|Pro]] | Halaman karya Anda yang dilihat semua orang. |
-| [[Docs/Developer/Membuat Pro#Langkah 1: Label|Label]] | Nama lembaga, tim, atau kelompok yang menaungi Pro. |
+| [[Docs/Developer/Label Platform dan Genre#Label|Label]] | Nama lembaga, tim, atau kelompok yang menaungi Pro. |
 | [[Docs/Developer/Penjualan/Membuat Item|Item]] | Hal yang dibeli lalu dipakai dari Inventory pembeli. |
 | [[Docs/Developer/Penjualan/Membuat Subscription|Subscription]] | Pilihan berlangganan, dapat berisi beberapa Item. |
 
@@ -28,13 +28,13 @@ Semua bagian saling terhubung: [[Docs/Pro/Apa itu Pro|Pro]] menjadi etalase, sed
 
 | Menu | Fungsi |
 | --- | --- |
-| [[^field|Notifications]] | Kegiatan orang lain pada Pro Anda, seperti berlangganan, berkomentar, dan memberi rating. |
+| [[^field|Notifications]] | Kegiatan pada Pro Anda, seperti berlangganan, berkomentar, dan memberi rating. Lihat [[Docs/Developer/Penjualan/Notifikasi Developer]]. |
 | [[^field|Label]] | Membuat dan mengubah Label. |
 | [[^field|Pro]] | Membuat, mengatur, dan memantau Pro. |
 | [[^field|Subscription]] | Membuat dan mengatur Subscription. |
 | [[^field|Item]] | Membuat dan mengatur Item. |
-| [[^field|Genre]] | Daftar genre yang dapat dipilih untuk Pro. |
-| [[^field|Platform]] | Daftar platform yang dapat dipilih untuk Pro. |
+| [[^field|Genre]] | Membuat Genre dan melihat yang dimiliki Label Anda. |
+| [[^field|Platform]] | Membuat Platform dan melihat yang dimiliki Label Anda. |
 
 >**note** Perbedaan di ponsel
 > Di layar kecil, menu berada di bagian bawah: [[^field|Pro]], [[^field|Subscription]], [[^field|Item]], dan [[^field|More]]. Menu lainnya ada di dalam [[^field|More]], termasuk [[^button|Back to Ginalne]].
@@ -52,23 +52,24 @@ Buka [[^field|Pro]] ➜ pilih Pro Anda. Halaman yang tersedia:
 
 | Halaman | Isi |
 | --- | --- |
-| [[^field|Overview]] | Ringkasan dan grafik kegiatan 30 hari terakhir. |
+| [[^field|Overview]] | Ringkasan dan grafik kegiatan 30 hari terakhir. Lihat [[Docs/Developer/Penjualan/Membaca Statistik]]. |
 | [[^field|Subscribers]] | Daftar pelanggan. |
-| [[^field|Access]] | Orang yang membantu mengelola Pro beserta perannya. |
+| [[^field|Access]] | Orang yang membantu mengelola Pro beserta perannya. Lihat [[Docs/Developer/Mengundang Admin dan Mengatur Akses]]. |
 | [[^field|Configuration]] | Pengaturan Pro. Lihat [[Docs/Developer/Mengonfigurasi Pro]]. |
 
 ## Batasan dan Catatan
 
 - Isi Pro menjadi tanggung jawab Anda sesuai [[Legal/Developer|Developer & Pro Guidelines]].
 - Anda hanya dapat membuka Pro, Subscription, dan Item yang Anda kelola.
+- Halaman pada [[#Memantau Pro]] tidak terbuka untuk semua peran. Lihat [[Docs/Developer/Mengundang Admin dan Mengatur Akses#Siapa yang Dapat Membuka Pengaturan]].
 
 ## Lihat Juga
 
-- [[Docs/Developer/Mengundang Admin dan Mengatur Akses]]
-- [[Docs/Developer/Penjualan/Membaca Statistik]]
+- [[Docs/Developer/Label Platform dan Genre]]
+- [[Docs/Developer/Mengatur Halaman Pro]]
+- [[Docs/Developer/Postingan Pro]]
 
 <!--
   * [TODO] Menu Setting belum tersedia di aplikasi, sehingga tidak ditulis di tabel menu.
-  * [TODO] Konfirmasi apakah setiap developer boleh menambah Genre dan Platform, atau hanya admin Ginalne.
   * [TODO] Tambahkan gambar Developer studio di komputer dan ponsel.
 -->

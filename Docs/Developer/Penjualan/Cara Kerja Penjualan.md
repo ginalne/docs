@@ -98,11 +98,10 @@ Pembeli cukup membandingkan dua pilihan, sedangkan tim tidak perlu mengatur akse
 > **Bolehkah satu Subscription dipakai oleh beberapa Pro?**
 > Boleh. Orang yang berlangganan akan tercatat di semua Pro yang tercakup.
 > **Apakah menaikkan harga memengaruhi pembeli lama?**
-> Tidak. Harga baru berlaku untuk pesanan berikutnya.
+> Tidak. Harga baru berlaku untuk pesanan berikutnya. Pesanan yang sudah dibuat tetap memakai harga lama, meskipun belum dibayar.
 > **Kapan saya menerima hasil penjualan?**
 > Ketentuannya ada di [[Legal/Developer|Developer & Pro Guidelines]].
 
 <!--
   * [TODO] Jelaskan cara dan jadwal pencairan hasil penjualan kepada developer. Aplikasi belum memiliki halaman untuk itu.
-  * [TODO] Konfirmasi bahwa order yang sudah dibuat tetap memakai harga lama ketika harga diubah.
 -->

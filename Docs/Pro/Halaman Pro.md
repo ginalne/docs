@@ -24,9 +24,10 @@ Halaman Pro dibuka lewat `www.ginalne.com/` diikuti tag Pro tersebut. Siapa pun 
 | [[^field|Pro Progress]] | Kemajuan karya dalam persen, bila ditampilkan developer. |
 | Rating | Nilai rata-rata dan jumlah pemberi nilai, bila rating diaktifkan. |
 | Deskripsi dan [[^field|Genre]] | Penjelasan karya serta kelompoknya. |
+| Konten samping | Informasi tambahan dari pengelola, misalnya versi terbaru atau jadwal. |
 | [[^field|Items]] | Item yang dijual terpisah dari Subscription. |
-| Postingan | Kabar dari developer dan pendukung. |
-| Percakapan langsung | Tempat mengobrol dengan pengunjung Pro lainnya. |
+| [[Docs/Komunitas/Postingan|Postingan]] | Kabar dari pengelola Pro, beserta komentar pembacanya. |
+| Percakapan langsung | Tempat mengobrol dengan pengunjung Pro lainnya. Anda perlu masuk untuk menulis. Hanya pesan terbaru yang tampil. |
 
 ## Tombol Utama
 
@@ -65,5 +66,6 @@ Buka rating dengan mengklik nilai pada halaman Pro. Anda dapat membaca penilaian
 
 <!--
   * [TODO] Tambahkan gambar halaman Pro dengan nomor penanda untuk setiap baris pada tabel Bagian Halaman.
-  * [TODO] Konfirmasi siapa saja yang dapat menulis di percakapan langsung (semua akun atau hanya pelanggan).
+  * [TODO] Menurut berkas firestore.rules, aturan akses percakapan langsung berakhir pada 29 November 2026. Periksa aturan yang terpasang di Firebase, perbarui bila perlu, lalu uji mengirim pesan.
+  * [TODO] Mengirim rating masih gagal di server. Setelah diperbaiki, terbitkan [[Docs/Pro/Memberi Rating]] dan ringkas bagian [[#Rating]].
 -->

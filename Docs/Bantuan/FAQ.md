@@ -52,6 +52,8 @@
 > Sejak Anda menekan [[^button|Use]], bukan sejak membayar.
 > **Dapatkah Item dipakai bersama orang lain?**
 > Dapat, sesuai batas pada Item. Lihat [[Docs/Inventory/Mengatur Pro dan Pengguna Item]].
+> **Saya menerima undangan lewat email. Apa yang harus saya lakukan?**
+> Buka tautannya, lalu terima atau tolak. Lihat [[Docs/Inventory/Menerima Undangan Item]].
 > **Bagaimana jika saya lupa memperpanjang?**
 > Akses terputus, tetapi data tidak dihapus. [[Docs/Inventory/Memperpanjang Item|Perpanjang Item]] untuk memulihkan aksesnya.
 
@@ -63,7 +65,7 @@
 > **Mengapa Item saya tidak dapat dihubungkan ke Pro?**
 > Item yang dijual sendiri membutuhkan harga atau batas per akun. Lihat [[Docs/Developer/Penjualan/Membuat Item#Harga dan Batas]].
 > **Dapatkah orang lain membantu mengelola Pro saya?**
-> Dapat. Undang mereka dari halaman [[^field|Access]] pada Pro Anda.
+> Dapat. Undang mereka dari halaman [[^field|Access]] pada Pro Anda. Lihat [[Docs/Developer/Mengundang Admin dan Mengatur Akses]].
 
 <!--
   * [TODO] Tambahkan pertanyaan yang paling sering masuk lewat WhatsApp dan email.

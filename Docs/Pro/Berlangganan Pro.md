@@ -31,7 +31,7 @@ Satu Subscription dapat berlaku untuk beberapa Pro sekaligus. Pro yang tercakup 
 Jika Pro hanya menyediakan Basic, daftar pilihan tidak muncul dan Anda langsung berlangganan.
 
 >**success** Anda sudah berlangganan
-> Pemberitahuan postingan baru muncul di ikon lonceng pada bilah navigasi.
+> Pemberitahuan postingan baru muncul di ikon lonceng pada bilah navigasi. Lihat [[Docs/Akun/Notifikasi]].
 
 ## Meningkatkan Pilihan
 
@@ -61,6 +61,5 @@ Basic diganti oleh pilihan yang baru. Subscription lain yang sudah Anda miliki t
 > Berhenti berlangganan tidak otomatis mengembalikan dana. Ketentuannya ada di [[Legal/Refund|Refund & Dispute Policy]].
 
 <!--
-  * [TODO] Konfirmasi bahwa tidak ada penagihan otomatis untuk Subscription berbayar, sekarang maupun dalam waktu dekat.
   * [TODO] Tambahkan gambar dialog pilihan Subscription.
 -->

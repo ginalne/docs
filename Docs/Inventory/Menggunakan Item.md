@@ -64,6 +64,6 @@ Jika Anda sudah memiliki Item yang sama dan masa aktifnya hampir atau sudah habi
 - [[Docs/Inventory/Memperpanjang Item]]
 
 <!--
-  * [TODO] Konfirmasi alasan sebuah Item dapat berstatus Suspended dan siapa yang dapat mencabutnya.
+  * [TODO] Status Suspended belum diberikan oleh bagian mana pun di aplikasi, sehingga hanya dapat dipasang langsung di database. Tentukan alasannya dan siapa yang dapat mencabutnya.
   * [TODO] Tambahkan gambar dialog Use.
 -->

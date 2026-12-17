@@ -20,6 +20,7 @@
 | Lupa password | Ikuti [[Docs/Akun/Masuk dan Reset Password#Reset Password]]. |
 | Akun Google atau Facebook tidak terhubung | Masuk dengan akun Ginalne Anda terlebih dahulu. Lihat [[Docs/Akun/Membuat Akun#Memakai Google atau Facebook]]. |
 | Kode SMS tidak masuk | Periksa negara dan nomornya, lalu klik [[^button|Send again]]. |
+| Pemberitahuan tidak muncul di browser | Izinkan pemberitahuan di pengaturan browser. Lihat [[Docs/Akun/Notifikasi#Jika Browser Memblokir]]. |
 | Nomor telepon ditolak | Nomor tersebut mungkin sudah dipakai akun lain. Gunakan nomor yang berbeda. |
 
 ## Pembelian
@@ -40,6 +41,7 @@ Jangan membayar dua kali untuk order yang sama ketika statusnya masih [[^value|P
 | Item tidak ada di Inventory | Pastikan order sudah berada di tab [[^field|Done]]. |
 | Aplikasi belum dapat dibuka | Tunggu satu sampai dua menit. Jika masih [[^field|Waiting to sync]], laporkan kepada kami. |
 | Rekan belum mendapat akses | Periksa apakah namanya masih bertanda [[^field|Invited]], lalu klik [[^button|Resend]]. |
+| Tautan undangan tidak dapat dibuka | Undangan sudah dipakai, dibatalkan, atau kedaluwarsa. Lihat [[Docs/Inventory/Menerima Undangan Item#Undangan Tidak Dapat Dibuka]]. |
 | Tidak dapat menambah Pro atau orang | Batas Item sudah tercapai. Lihat [[Docs/Inventory/Mengatur Pro dan Pengguna Item#Batas Pro dan Pengguna]]. |
 | [[^button|Renew]] tidak tersedia | Lihat [[Docs/Inventory/Memperpanjang Item#Saat Item Tidak Dapat Diperpanjang]]. |
 
@@ -51,7 +53,8 @@ Jangan membayar dua kali untuk order yang sama ketika statusnya masih [[^value|P
 | Tag tidak dapat dipakai | Tag sudah dimiliki Pro lain atau tidak sesuai [[Docs/Developer/Membuat Pro#Aturan Isian|aturan isian]]. |
 | Pro tidak tampil di beranda | Pastikan [[^field|Public]] dicentang di [[Docs/Developer/Mengonfigurasi Pro#Keterlihatan dan Partisipasi|Configuration]]. |
 | Subscription tidak tampil di halaman Pro | Pastikan bersifat publik dan sudah dihubungkan. Lihat [[Docs/Developer/Penjualan/Cara Kerja Penjualan#Syarat agar Dapat Dibeli]]. |
-| Perubahan tidak tersimpan | Klik [[^button|Update]] setelah mengubah pengaturan. |
+| Perubahan tidak tersimpan | Klik [[^button|Update]] setelah mengubah pengaturan, atau [[^button|Save Pro]] di [[Docs/Developer/Mengatur Halaman Pro|edit mode]]. |
+| Halaman Configuration tidak dapat dibuka | Peran Anda mungkin tidak mencakupnya. Lihat [[Docs/Developer/Mengundang Admin dan Mengatur Akses#Siapa yang Dapat Membuka Pengaturan]]. |
 
 ## Halaman Tidak Termuat
 
@@ -64,7 +67,7 @@ Jangan membayar dua kali untuk order yang sama ketika statusnya masih [[^value|P
 
 | Jalur | Alamat |
 | --- | --- |
-| Formulir laporan | [Report](https://www.ginalne.com/clfb) di bilah navigasi |
+| Formulir laporan | [Report](https://www.ginalne.com/clfb) di bilah navigasi. Lihat [[Docs/Bantuan/Memberi Masukan]]. |
 | Email | [admin@ginalne.com](mailto:admin@ginalne.com) |
 | WhatsApp | +62 851-7431-4159 |
 

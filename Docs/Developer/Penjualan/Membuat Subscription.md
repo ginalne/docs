@@ -62,6 +62,8 @@ Item masuk ke Inventory pembeli setelah pesanannya lunas.
 2. Ubah yang diperlukan.
 3. Klik [[^button|Update]].
 
+Harga dan isi yang baru berlaku untuk pesanan berikutnya. Pesanan yang sudah dibuat tetap memakai harga dan isi lama, dan Item yang sudah diterima pembeli tidak berubah.
+
 Pro yang tercakup juga dapat diatur dari halaman Pro, lihat [[Docs/Developer/Mengonfigurasi Pro#Menghubungkan Subscription]].
 
 ## Lihat Juga
@@ -71,6 +73,5 @@ Pro yang tercakup juga dapat diatur dari halaman Pro, lihat [[Docs/Developer/Men
 
 <!--
   * [TODO] Formulir memiliki pilihan "Have Expired Date" dengan isian Expired Date. Nilainya disimpan, tetapi belum ada bagian aplikasi yang menghentikan penawaran pada tanggal tersebut, sehingga tidak ditulis di halaman ini. Tambahkan setelah fiturnya berjalan.
-  * [TODO] Konfirmasi dampak bagi pelanggan lama ketika Item di dalam Subscription diubah.
   * [TODO] Tambahkan gambar formulir Subscription.
 -->
